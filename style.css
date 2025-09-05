@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: Georgia, serif;
+}
+
+main {
+  max-width: 1235px;
+  margin: auto;
+  padding: 5% 5%; /* igual ao Twine */
+  font-size: 1.5em; /* aumenta o texto */
+  line-height: 1.5em; /* mesma altura de linha */
+}
+
+h1, h2 {
+     display: inline-block;
+    transform: perspective(50vw) rotateX(39deg);
+}
+
+button {
+  background: #4169e1;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  margin-top: 1rem;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #00bfff;
+}
+
+.hidden {
+  display: none;
+}
+
+
+.nav-arrows {
+  position: fixed;
+  top: 50%; /* altura da tela */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.arrow {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  padding: 0.5rem;
+  cursor: pointer;
+  pointer-events: all;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
